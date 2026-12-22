@@ -95,7 +95,7 @@ components/
   animations/           FadeUp wrapper for Framer Motion scroll reveals
 lib/
   constants.ts          URLs, nav structure, social links
-  boardMembers.ts       Board member data (7 entries)
+  boardMembers.ts       Board member data (4 entries)
   grantFaq.ts           Grant FAQ data (14 entries)
   utils.ts              Utility functions (cn)
 public/assets/          Images (logo, stock photos, board headshots)
